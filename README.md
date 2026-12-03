@@ -2,6 +2,8 @@
 
 [Open the public microsite](https://hamid-k.github.io/OT-Iran-Nexus/)
 
+Hamid Kashfi · [@hkashfi on X](https://x.com/hkashfi)
+
 A public-source investigation of cyber incidents affecting commercial refrigeration and other operational technology (OT). The graphs cover the 2026 cold-chain incidents in Europe, reports from Israel and U.S. military commissaries, and the wider record of Iran-linked OT activity and industrial cybersecurity training.
 
 ## Interactive views
@@ -31,6 +33,7 @@ A public-source investigation of cyber incidents affecting commercial refrigerat
 - [Reuters via Military Times · The U.S. commissary investigation](https://www.militarytimes.com/pentagon/2026/10/29/pentagon-treating-military-base-freezer-malfunctions-as-suspected-cyberattack-officials-say/).
 - [FBI and partners · Joint cold-chain advisory](https://www.ic3.gov/CSA/2026/261105.pdf) and [CISA and partners · Unitronics advisory](https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-335a).
 - [Omri Segev Moyal · Original X post comparing the incidents](https://x.com/GelosSnake/status/2120141409172775289). The post presents the author’s assessment of possible links across cases.
+- [Unit 42 and Siemens ProductCERT · CyberAv3ngers targeting of U.S. and UK industrial systems](https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/) and [Recorded Future · GreenJuliett targeting and AI-related infrastructure observations](https://www.recordedfuture.com/blog/ai-industrial-attack-workflow).
 
 ## Reading the evidence
 
